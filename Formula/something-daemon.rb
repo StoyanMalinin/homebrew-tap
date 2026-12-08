@@ -12,11 +12,11 @@ class SomethingDaemon < Formula
   on_macos do
     on_arm do
       url "https://github.com/StoyanMalinin/something/releases/download/v0.1.0/something-daemon-0.1.0-aarch64-macos.tar.gz"
-      sha256 "7fc9c278897fb108b0369a86c437d63fc7a1aa4d2e76d2e6f71342d5ebeb4574"
+      sha256 "7f38dd380b2c73886d153f2130e814991e38b1c2404f14e2bd15a07746184201"
     end
     on_intel do
       url "https://github.com/StoyanMalinin/something/releases/download/v0.1.0/something-daemon-0.1.0-x86_64-macos.tar.gz"
-      sha256 "e93ae88a7a4bd6f17da79643bbf686469e2265a2b6c2f09d0fb8c74f80c9c013"
+      sha256 "03d84f908b73e1f12af3576b34d52bbc6dfe99a68c2a0eb11cd005e631597742"
     end
   end
 
